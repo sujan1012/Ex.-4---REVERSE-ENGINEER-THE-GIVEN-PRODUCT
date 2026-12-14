@@ -1,7 +1,7 @@
 
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
-### DATE: 
+### DATE: 11-12-2026
 
 ## AIM: 
 ### To reverse engineering the product and prototyping the same in 3D printer.
@@ -43,7 +43,7 @@
 
 
 ### Name: Sujan S
-### Register Number:26018146
+### Register Number:26018145
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
