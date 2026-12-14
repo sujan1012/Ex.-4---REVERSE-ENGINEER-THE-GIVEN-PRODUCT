@@ -1,3 +1,4 @@
+
 # Ex.   - REVERSE ENGINEER THE GIVEN PRODUCT
 
 ### DATE: 
@@ -32,11 +33,17 @@
 
 ## Input:
 
+<img width="403" height="730" alt="image" src="https://github.com/user-attachments/assets/d3e6e7b4-424e-4abf-a27f-c507220eeb84" />
+
+
 ### Output:
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/9a1f7f54-5cd5-4212-94f6-a22a0516fde4" />
 
 
-### Name:
-### Register Number:
+
+
+### Name: Sujan S
+### Register Number:26018146
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
